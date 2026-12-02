@@ -1,0 +1,20 @@
+{
+  "name": "earguard-server",
+  "version": "1.0.0",
+  "description": "Self-hosted EarGuard safe-listening telemetry server & Solid 2.0 WHO H.870 workbench",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "scripts": {
+    "install:all": "npm install && npm --prefix web install",
+    "build:web": "npm --prefix web run build",
+    "start": "node server/index.mjs",
+    "dev:server": "node --watch server/index.mjs",
+    "dev:web": "npm --prefix web run dev"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
